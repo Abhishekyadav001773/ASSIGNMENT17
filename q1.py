@@ -1,0 +1,6 @@
+# Write a python script to store multiple items in a single variable ( Items are “Java”
+# ,“Python”, “SQL”, “C” ) using tuple
+
+t1=tuple([ i for i in input("Enter a MUltiple items separeted by comma-:").split(',')])
+
+print (t1)
